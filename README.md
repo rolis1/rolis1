@@ -54,25 +54,27 @@
 
 ---
 
-## GitHub Statistics
+
+<h2 align="center">GitHub Statistics</h2>
 
 <p align="center">
   <img
     width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=rolis1&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true"
+    src="https://github-stats-extended.vercel.app/api?username=rolis1&show_icons=true&theme=transparent&hide_border=true"
   />
   <img
     width="49%"
-    src="https://github-readme-streak-stats.demolab.com?user=rolis1&theme=transparent&hide_border=true"
+    src="https://streak-stats.demolab.com?user=rolis1&theme=transparent&hide_border=true"
   />
 </p>
 
 <p align="center">
   <img
     width="45%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=rolis1&layout=compact&theme=transparent&hide_border=true&langs_count=8"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=rolis1&layout=compact&theme=transparent&hide_border=true&langs_count=8"
   />
 </p>
+
 
 ---
 
